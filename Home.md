@@ -7,7 +7,7 @@ Welcome to the EMT wiki!
 * Life insurance 
 * Telehealth platform 
 * Physical consultation
-* Digital prescription & reminder
+* Digital prescription & reminder- [https://patient.gudmed.in/pdprescription](https://patient.gudmed.in/pdprescription)
 * Daily census & records
 * IPD monitoring
 * Remote monitoring-https://globalmedics.ai
