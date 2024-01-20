@@ -3,8 +3,17 @@ Welcome to the EMT wiki!
 * Public awareness- https://youtu.be/iVSzsKoVQQo?si=XhoXxH5B4DGwz_yl
 ## Medical Management
 * Health insurance 
-* Professional indemnity insurance 
+* Professional indemnity insurance
+* Life insurance 
 * Telehealth platform 
-* Physical consultation 
+* Physical consultation
+* Digital prescription & reminder
+* Daily census & records
+* IPD monitoring
 * Remote monitoring-https://globalmedics.ai
-### Technology 
+* Pathology Labs
+* Radiology centers
+* PET scan centers
+* Ambulance services
+
+### Technology
